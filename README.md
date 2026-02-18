@@ -4,6 +4,18 @@
 
 Build a generic storage system that can serialize and deserialize data using different formats (Borsh, Bincode and JSON). This challenge will help you understand Rust traits, generics, PhantomData, and how to work with multiple serialization libraries.
 
+
+## Solution
+Simple person object to serialize, data size results 59 bytes
+
+
+```
+  Borsh    : 70 bytes (Solanas choice ⚡)                                                                                                                                            
+  Bincode  : 82 bytes (not bad use protos instead)                                                                                                                                             
+  Json   🤮: 100 bytes (slow on wire, send email instead) 
+                                                                                                                                 
+```
+
 ## Requirements
 
 ### 1. Define a Serializer Trait
